@@ -1,0 +1,23 @@
+# Clés API
+.env
+
+# Environnement virtuel
+venv/
+venv311/
+
+# Python
+__pycache__/
+*.pyc
+
+# Rapports générés
+rapport.md
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# CrewAI
+.crewai/
